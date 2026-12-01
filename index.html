@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title id="pageTitle">شركة ناش تكا | Nash Tikka Company</title>
+    <meta name="description" content="شركة ناش تكا - شركة مطاعم في مكة المكرمة، تدير علامتي مطعم ناش تكا ومطعم سنوك برجر. السجل التجاري 7035150056.">
+    <link rel="canonical" href="https://nashtikka.com/">
     <link rel="icon" type="image/png" href="nash-logo.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -19,31 +21,31 @@
         }
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
         body { background-color: var(--bg-color); color: var(--dark); line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; transition: 0.3s; }
-        
+
         header { background: var(--secondary); color: white; padding: 1.2rem 25px; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.2); display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid var(--primary); }
-        
+
         .logo-area { display: flex; align-items: center; gap: 12px; cursor: pointer; text-decoration: none; }
         .header-logo { width: 45px; height: 45px; object-fit: contain; border-radius: 50%; background: white; padding: 2px; border: 2px solid var(--primary); }
         .logo-area h1 { font-size: 1.4rem; color: #fff; font-weight: 700; letter-spacing: 0.5px; transition: 0.3s; }
         .logo-area:hover h1 { color: #f0f0f0; }
-        
-        .menu-icon { font-size: 1.8rem; cursor: pointer; color: white; transition: 0.3s; background: rgba(255,255,255,0.1); padding: 5px 12px; border-radius: 6px; }
+
+        .menu-icon { font-size: 1.8rem; cursor: pointer; color: white; transition: 0.3s; background: rgba(255,255,255,0.1); padding: 5px 12px; border-radius: 6px; border: none; }
         .menu-icon:hover { color: white; background: var(--primary); }
 
-        .side-menu { position: fixed; top: 0; right: -100%; width: 320px; height: 100%; background: #fff; box-shadow: -5px 0 25px rgba(0,0,0,0.2); z-index: 2000; transition: right 0.4s ease-in-out; display: flex; flex-direction: column; justify-content: space-between; padding: 30px 20px; text-align: center; }
+        .side-menu { position: fixed; top: 0; right: -100%; width: 320px; max-width: 90%; height: 100%; background: #fff; box-shadow: -5px 0 25px rgba(0,0,0,0.2); z-index: 2000; transition: right 0.4s ease-in-out; display: flex; flex-direction: column; justify-content: space-between; padding: 30px 20px; text-align: center; overflow-y: auto; }
         .side-menu.open { right: 0; }
         html[dir="ltr"] .side-menu { right: auto; left: -100%; box-shadow: 5px 0 25px rgba(0,0,0,0.2); transition: left 0.4s ease-in-out; }
         html[dir="ltr"] .side-menu.open { left: 0; }
         html[dir="ltr"] .close-btn { align-self: flex-start; }
 
-        .close-btn { font-size: 1.8rem; cursor: pointer; color: var(--secondary); align-self: flex-end; transition: 0.3s; }
+        .close-btn { font-size: 1.8rem; cursor: pointer; color: var(--secondary); align-self: flex-end; transition: 0.3s; background: none; border: none; }
         .close-btn:hover { color: var(--primary); }
-        
+
         .side-nav-links { list-style: none; display: flex; flex-direction: column; gap: 15px; margin-top: 20px; }
         .side-nav-links li a { font-size: 1.25rem; font-weight: 700; color: var(--secondary); text-decoration: none; padding: 12px; border-radius: 8px; transition: 0.3s; display: block; cursor: pointer; background: #fafafa; border: 1px solid #e0e0e0; }
         .side-nav-links li a:hover { background: var(--secondary); color: white; border-color: var(--secondary); }
-        
-        .lang-switch { cursor: pointer; font-size: 1.2rem; font-weight: 700; color: var(--secondary); background-color: #fafafa; margin: 20px 0; padding: 12px; border-radius: 8px; display: block; transition: 0.3s; border: 1px solid #e0e0e0; text-align: center; }
+
+        .lang-switch { cursor: pointer; font-size: 1.2rem; font-weight: 700; color: var(--secondary); background-color: #fafafa; margin: 20px 0; padding: 12px; border-radius: 8px; display: block; width: 100%; transition: 0.3s; border: 1px solid #e0e0e0; text-align: center; text-decoration: none; }
         .lang-switch:hover { background-color: var(--secondary); color: white; border-color: var(--secondary); transform: translateY(-2px); }
 
         .side-menu-logo { margin-top: auto; padding-top: 20px; border-top: 1px solid #eee; }
@@ -57,27 +59,27 @@
         .hero .container { position: relative; z-index: 3; max-width: 800px; margin: 0 auto; }
         .hero h2 { font-size: 2.8rem; margin-bottom: 20px; color: #fff; }
         .hero p { font-size: 1.2rem; margin-bottom: 30px; }
-        
+
         .section { padding: 60px 20px; max-width: 1200px; margin: 0 auto; width: 100%; }
         .section-title { text-align: center; margin-bottom: 40px; }
         .section-title h2 { font-size: 2.2rem; color: var(--secondary); position: relative; display: inline-block; padding-bottom: 10px; }
         .section-title h2::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 80px; height: 3px; background: var(--secondary); }
-        
-        .brands-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+
+        .brands-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
         .brand-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.08); text-align: center; padding: 30px; border: 1px solid #eee; border-top: 6px solid var(--secondary); transition: transform 0.3s; }
         .brand-card.snok { border-top-color: var(--snok-color); }
         .brand-card:hover { transform: translateY(-5px); }
         .brand-logo { width: 90px; height: 90px; object-fit: contain; margin: 0 auto 15px; display: block; border-radius: 50%; background: #f1f1f1; padding: 5px; border: 1px solid #ddd; }
         .brand-card h3 { font-size: 1.8rem; margin: 10px 0; color: var(--dark); }
         .brand-card p { color: var(--gray); margin-bottom: 15px; }
-        
+
         .brand-icons { display: flex; justify-content: center; gap: 12px; margin-top: 20px; }
         .brand-icons a { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 50%; color: white; text-decoration: none; font-size: 1.1rem; transition: 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.15); }
         .brand-icons a:hover { transform: scale(1.1); }
         .icon-map { background: #4285F4; }
         .icon-insta { background: #E1306C; }
         .icon-tiktok { background: #000000; }
-        
+
         .icon-linktree { background-color: transparent; display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 50%; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.15); transition: 0.3s; }
         .icon-linktree:hover { transform: scale(1.1); }
         .icon-linktree img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
@@ -85,35 +87,41 @@
         .image-slideshow-container { max-width: 900px; height: 420px; margin: 40px auto 0; position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1); background: #000; }
         .feature-slide { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-size: cover; background-position: center; opacity: 0; transition: opacity 1.2s ease-in-out; }
         .feature-slide.active { opacity: 1; }
+        @media (max-width: 768px) { .image-slideshow-container { height: 260px; } .hero h2 { font-size: 2rem; } }
 
         .btn { display: inline-block; background: var(--secondary); color: white; padding: 10px 25px; border-radius: 30px; text-decoration: none; font-weight: bold; transition: 0.3s; }
         .btn:hover { opacity: 0.9; transform: scale(1.05); }
 
         .info-box { background: white; border-radius: 12px; padding: 40px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border: 1px solid #eee; margin-bottom: 20px; text-align: justify; max-width: 900px; margin-left: auto; margin-right: auto; }
-        
+        .info-box a { color: var(--secondary); text-decoration: none; font-weight: 600; }
+        .info-box a:hover { text-decoration: underline; }
+
         .page-content { display: none; }
         .page-content.active { display: block; }
 
-        /* تعديلات الفوتر المتجاوب للكمبيوتر والجوال */
         footer { background: var(--secondary); color: white; padding: 50px 20px 20px; margin-top: auto; border-top: 4px solid var(--primary); }
         .footer-container { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; text-align: right; }
         html[dir="ltr"] .footer-container { text-align: left; }
-        
+
         .footer-col h3 { font-size: 1.2rem; margin-bottom: 15px; color: white; }
         .footer-col p { font-size: 0.95rem; color: #f0f0f0; margin-bottom: 8px; }
+        .footer-col p a { color: #fff; text-decoration: none; }
+        .footer-col p a:hover { text-decoration: underline; }
         .footer-social-row { display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
         html[dir="ltr"] .footer-social-row { justify-content: flex-start; }
-        
+
         .footer-social-row a { display: inline-flex; align-items: center; justify-content: center; width: 35px; height: 35px; background: rgba(255,255,255,0.2); color: white; border-radius: 50%; font-size: 0.9rem; text-decoration: none; transition: 0.3s; }
         .footer-social-row a:hover { background: var(--primary); }
         .footer-social-row a img { width: 16px; height: 16px; object-fit: contain; filter: brightness(0) invert(1); }
-        
+
         .footer-left-col { text-align: left; }
         html[dir="ltr"] .footer-left-col { text-align: right; }
 
         .footer-bottom { text-align: center; border-top: 1px solid rgba(255,255,255,0.2); margin-top: 35px; padding-top: 20px; font-size: 0.85rem; color: #f0f0f0; }
+        .footer-bottom a { color: #fff; text-decoration: none; margin: 0 8px; }
+        .footer-bottom a:hover { text-decoration: underline; }
+        .footer-bottom p { margin-top: 6px; }
 
-        /* تخصيص الشاشات الصغيرة (الجوال): تصبح الأعمدة تحت بعضها ومحاذاة بالنص */
         @media (max-width: 768px) {
             .footer-container { grid-template-columns: 1fr; text-align: center; gap: 30px; }
             html[dir="ltr"] .footer-container { text-align: center; }
@@ -127,84 +135,86 @@
 <body>
 
     <header>
-        <a class="logo-area" onclick="switchPage('home')">
+        <a class="logo-area" href="#home">
             <img src="company-logo.png" alt="شعار شركة ناش تكا" class="header-logo">
             <h1 id="brandHeaderName">شركة ناش تكا</h1>
         </a>
-        <div class="menu-icon" onclick="toggleMenu()">
+        <button class="menu-icon" onclick="toggleMenu()" aria-label="القائمة">
             <i class="fas fa-bars"></i>
-        </div>
+        </button>
     </header>
 
-    <div class="side-menu" id="sideMenu">
-        <div class="close-btn" onclick="toggleMenu()">
+    <nav class="side-menu" id="sideMenu">
+        <button class="close-btn" onclick="toggleMenu()" aria-label="إغلاق">
             <i class="fas fa-times"></i>
-        </div>
-        
+        </button>
+
         <ul class="side-nav-links">
-            <li><a onclick="switchPage('home')" id="navHome">الرئيسية</a></li>
-            <li><a onclick="switchPage('about')" id="navAbout">نبذة عنا</a></li>
-            <li><a onclick="switchPage('contact')" id="navContact">تواصل معنا</a></li>
+            <li><a href="#home" data-t="navHome">الرئيسية</a></li>
+            <li><a href="#about" data-t="navAbout">نبذة عنا</a></li>
+            <li><a href="#contact" data-t="navContact">تواصل معنا</a></li>
+            <li><a href="privacy.html" class="privacy-link" data-t="navPrivacy">سياسة الخصوصية</a></li>
         </ul>
 
         <div>
-            <div class="lang-switch" onclick="toggleLanguage()" id="langBtn">English 🇬🇧</div>
+            <a href="?lang=en" class="lang-switch" onclick="toggleLanguage(); return false;" id="langBtn">English 🇬🇧</a>
         </div>
 
         <div class="side-menu-logo">
             <img src="company-logo.png" alt="ناش تكا">
-            <p id="sideMenuSubText">Nash Tikka Company</p>
+            <p>Nash Tikka Company</p>
         </div>
-    </div>
+    </nav>
 
     <!-- الصفحة الرئيسية -->
+    <main>
     <div id="homePage" class="page-content active">
         <section class="hero">
             <div class="hero-slide active" style="background-image: url('hero-slide-1.jpg');"></div>
             <div class="hero-slide" style="background-image: url('hero-slide-2.jpg');"></div>
             <div class="hero-slide" style="background-image: url('hero-slide-3.jpg');"></div>
-            
+
             <div class="container">
-                <h2 id="heroTitle">مذاق صُنع بحب منذ 2022</h2>
-                <p id="heroDesc">نعمل في شركة ناش تكا على إثراء قطاع الأغذية والمشروبات من خلال تقديم مفاهيم طهي مبتكرة تعتمد أعلى معايير الجودة والضيافة في مكة المكرمة.</p>
-                <a href="#brandsSection" class="btn" id="heroBtn">استكشف مطاعمنا</a>
+                <h2 data-t="heroTitle">مذاق صُنع بحب منذ 2022</h2>
+                <p data-t="heroDesc">نعمل في شركة ناش تكا على إثراء قطاع الأغذية والمشروبات من خلال تقديم مفاهيم طهي مبتكرة تعتمد أعلى معايير الجودة والضيافة في مكة المكرمة.</p>
+                <a href="#brands" class="btn" data-t="heroBtn">استكشف مطاعمنا</a>
             </div>
         </section>
 
         <section class="section" id="brandsSection">
             <div class="section-title">
-                <h2 id="brandsTitle">علاماتنا التجارية</h2>
+                <h2 data-t="brandsTitle">علاماتنا التجارية</h2>
             </div>
             <div class="brands-grid">
                 <!-- ناش تكا -->
                 <div class="brand-card">
                     <img src="nash-logo.png" alt="ناش تكا" class="brand-logo">
-                    <h3 id="nashCardTitle">مطعم ناش تكا</h3>
-                    <p id="nashDesc">وجهة عشاق التكا والمشويات بنكهات خاصة وتتبيلات مدروسة تعكس التزامنا بالابتكار والأصالة.</p>
-                    <p style="font-size: 0.9rem; color: var(--gray); margin-bottom: 5px;" id="nashLocText">مكة - الشوقية</p>
-                    
+                    <h3 data-t="nashCardTitle">مطعم ناش تكا</h3>
+                    <p data-t="nashDesc">وجهة عشاق التكا والمشويات بنكهات خاصة وتتبيلات مدروسة تعكس التزامنا بالابتكار والأصالة.</p>
+                    <p style="font-size: 0.9rem; color: var(--gray); margin-bottom: 5px;" data-t="nashLocText">مكة - الشوقية</p>
+
                     <div class="brand-icons">
-                        <a href="https://maps.app.goo.gl/NEBgCR69rZoHZHNW9" target="_blank" class="icon-map" title="قوقل ماب"><i class="fas fa-map-marker-alt"></i></a>
-                        <a href="https://www.instagram.com/nashtikka" target="_blank" class="icon-insta" title="إنستقرام"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.tiktok.com/@nashtikka" target="_blank" class="icon-tiktok" title="تيك توك"><i class="fab fa-tiktok"></i></a>
-                        <a href="https://linktr.ee/nashtikka" target="_blank" class="icon-linktree" title="لينك تري">
+                        <a href="https://maps.app.goo.gl/NEBgCR69rZoHZHNW9" target="_blank" rel="noopener" class="icon-map" title="قوقل ماب"><i class="fas fa-map-marker-alt"></i></a>
+                        <a href="https://www.instagram.com/nashtikka" target="_blank" rel="noopener" class="icon-insta" title="إنستقرام"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@nashtikka" target="_blank" rel="noopener" class="icon-tiktok" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://linktr.ee/nashtikka" target="_blank" rel="noopener" class="icon-linktree" title="لينك تري">
                             <img src="linktree-logo.png" alt="Linktree">
                         </a>
                     </div>
                 </div>
-                
+
                 <!-- سنوك برجر -->
                 <div class="brand-card snok">
                     <img src="snok-logo.png" alt="سنوك برجر" class="brand-logo">
-                    <h3 id="snokCardTitle">مطعم سنوك برجر</h3>
-                    <p id="snokDesc">تجربة برجر عصرية ومتكاملة تعتمد على المكونات الطازجة يومياً والتحضير الدقيق لتقديم طعم لا يُنسى.</p>
-                    <p style="font-size: 0.9rem; color: var(--gray); margin-bottom: 5px;" id="snokLocText">مكة - الشرائع</p>
-                    
+                    <h3 data-t="snokCardTitle">مطعم سنوك برجر</h3>
+                    <p data-t="snokDesc">تجربة برجر عصرية ومتكاملة تعتمد على المكونات الطازجة يومياً والتحضير الدقيق لتقديم طعم لا يُنسى.</p>
+                    <p style="font-size: 0.9rem; color: var(--gray); margin-bottom: 5px;" data-t="snokLocText">مكة - الشرائع</p>
+
                     <div class="brand-icons">
-                        <a href="https://maps.app.goo.gl/EGSpajR4fYFLCVtD8" target="_blank" class="icon-map" title="قوقل ماب"><i class="fas fa-map-marker-alt"></i></a>
-                        <a href="https://www.instagram.com/snok.burger/" target="_blank" class="icon-insta" title="إنستقرام"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.tiktok.com/@snok.burger.sa" target="_blank" class="icon-tiktok" title="تيك توك"><i class="fab fa-tiktok"></i></a>
-                        <a href="https://linktr.ee/snokburger" target="_blank" class="icon-linktree" title="لينك تري">
+                        <a href="https://maps.app.goo.gl/EGSpajR4fYFLCVtD8" target="_blank" rel="noopener" class="icon-map" title="قوقل ماب"><i class="fas fa-map-marker-alt"></i></a>
+                        <a href="https://www.instagram.com/snok.burger/" target="_blank" rel="noopener" class="icon-insta" title="إنستقرام"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@snok.burger.sa" target="_blank" rel="noopener" class="icon-tiktok" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://linktr.ee/snokburger" target="_blank" rel="noopener" class="icon-linktree" title="لينك تري">
                             <img src="linktree-logo.png" alt="Linktree">
                         </a>
                     </div>
@@ -225,31 +235,24 @@
         </div>
     </div>
 
-    <!-- صفحة نبذة عنا وتحتها سلايدر الصور -->
+    <!-- صفحة نبذة عنا -->
     <div id="aboutPage" class="page-content">
         <section class="section">
             <div class="section-title">
-                <h2 id="aboutMainTitle">نبذة عنا</h2>
+                <h2 data-t="aboutMainTitle">نبذة عنا</h2>
             </div>
             <div class="info-box">
-                <h3 id="aboutSubHeading" style="color: var(--secondary); margin-bottom: 15px; font-size: 1.4rem;">قصتنا – مذاق صُنع بحب منذ 2022</h3>
-                <p id="aboutText1" style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 15px;">
-                    بدأت حكاية شركة ناش تكا في قلب مكة المكرمة عام 2022م، بدافع شغفنا العميق بصناعة تجارب طعام استثنائية تبقى في الذاكرة. لم تكن الغاية مجرد تقديم وجبات، بل خلق لحظات ممتعة تجمع العائلة والأصدقاء حول أطباق محضّرة بعناية فائقة.
-                </p>
-                <p id="aboutText2" style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 15px;">
-                    تترجم الشركة هذا الشغف عبر علامتين مميزتين:
-                </p>
-                <ul id="aboutList" style="margin-right: 20px; margin-bottom: 15px; font-size: 1.1rem; line-height: 1.8;">
+                <h3 data-t="aboutSubHeading" style="color: var(--secondary); margin-bottom: 15px; font-size: 1.4rem;">قصتنا – مذاق صُنع بحب منذ 2022</h3>
+                <p data-t="aboutText1" style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 15px;">بدأت حكاية شركة ناش تكا في قلب مكة المكرمة عام 2022م، بدافع شغفنا العميق بصناعة تجارب طعام استثنائية تبقى في الذاكرة. لم تكن الغاية مجرد تقديم وجبات، بل خلق لحظات ممتعة تجمع العائلة والأصدقاء حول أطباق محضّرة بعناية فائقة.</p>
+                <p data-t="aboutText2" style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 15px;">تترجم الشركة هذا الشغف عبر علامتين مميزتين:</p>
+                <ul data-t="aboutList" data-html="1" style="margin-inline-start: 20px; margin-bottom: 15px; font-size: 1.1rem; line-height: 1.8;">
                     <li><strong>ناش تكا (الشوقية):</strong> حيث يلتقي سر التتبيل بإتقان التحضير ليقدم لكم تجربة تكا فريدة غنية بالنكهات اللذيذة.</li>
                     <li><strong>سنوك برجر (الشرائع):</strong> وجهة البرجر العصري لعشاق اللحم الطازج، والخبز الطري، والصوصات المبتكرة.</li>
                 </ul>
-                <p id="aboutText3" style="font-size: 1.1rem; line-height: 1.8;">
-                    نلتزم في كل مطعم تديره عائلة ناش تكا باختيار أجود المكونات المحلية الطازجة واتباع أعلى مقاييس النظافة والسلامة، لنقدم لكم دائماً المذاق الذي تستحقونه.
-                </p>
+                <p data-t="aboutText3" style="font-size: 1.1rem; line-height: 1.8;">نلتزم في كل مطعم تديره عائلة ناش تكا باختيار أجود المكونات المحلية الطازجة واتباع أعلى مقاييس النظافة والسلامة، لنقدم لكم دائماً المذاق الذي تستحقونه.</p>
             </div>
         </section>
 
-        <!-- سلايدر الصور في صفحة نبذة عنا -->
         <div class="section" style="padding-top: 0;">
             <div class="image-slideshow-container">
                 <div class="feature-slide active" style="background-image: url('slider-img-1.jpg');"></div>
@@ -266,198 +269,208 @@
     <div id="contactPage" class="page-content">
         <section class="section">
             <div class="section-title">
-                <h2 id="contactMainTitle">تواصل معنا</h2>
+                <h2 data-t="contactMainTitle">تواصل معنا</h2>
             </div>
             <div class="info-box" style="max-width: 600px; text-align: center;">
-                <h3 id="contactInfoHeading" style="margin-bottom: 20px; color: var(--secondary);">تواصل مع إدارة الشركة</h3>
-                <p style="font-size: 1.1rem; margin: 15px 0;" id="contactPhoneDisplay"><strong>رقم الجوال:</strong> 0504526880</p>
-                <p style="font-size: 1.1rem; margin: 15px 0;" id="contactEmailDisplay"><strong>البريد الإلكتروني:</strong> Nashtikka@gmail.com</p>
-                <p style="font-size: 1.1rem; margin: 15px 0;" id="contactLocationDisplay"><strong>العنوان:</strong> مكة المكرمة، المملكة العربية السعودية</p>
+                <h3 data-t="contactInfoHeading" style="margin-bottom: 20px; color: var(--secondary);">تواصل مع إدارة الشركة</h3>
+                <p style="font-size: 1.1rem; margin: 15px 0;"><strong data-t="lblPhone">رقم الجوال:</strong> <a href="tel:+966504526880" dir="ltr">0504526880</a></p>
+                <p style="font-size: 1.1rem; margin: 15px 0;"><strong data-t="lblEmail">البريد الإلكتروني:</strong> <a href="mailto:info@nashtikka.com">info@nashtikka.com</a></p>
+                <p style="font-size: 1.1rem; margin: 15px 0;"><strong data-t="lblAddress">العنوان:</strong> <span data-t="addressText">مكة المكرمة، المملكة العربية السعودية</span></p>
             </div>
         </section>
     </div>
+    </main>
 
     <!-- تذييل الصفحة -->
     <footer>
         <div class="footer-container">
             <div class="footer-col">
-                <h3 id="footerCol1Title">روابط الفروع ومنصات التواصل</h3>
-                <p><strong id="footerNashLabel">ناش تكا:</strong></p>
+                <h3 data-t="footerCol1Title">روابط الفروع ومنصات التواصل</h3>
+                <p><strong data-t="footerNashLabel">ناش تكا:</strong></p>
                 <div class="footer-social-row">
-                    <a href="https://maps.app.goo.gl/NEBgCR69rZoHZHNW9" target="_blank" title="قوقل ماب"><i class="fas fa-map-marker-alt"></i></a>
-                    <a href="https://www.instagram.com/nashtikka" target="_blank" title="إنستقرام"><i class="fab fa-instagram"></i></a>
-                    <a href="https://www.tiktok.com/@nashtikka" target="_blank" title="تيك توك"><i class="fab fa-tiktok"></i></a>
-                    <a href="https://linktr.ee/nashtikka" target="_blank" title="لينك تري">
+                    <a href="https://maps.app.goo.gl/NEBgCR69rZoHZHNW9" target="_blank" rel="noopener" title="قوقل ماب"><i class="fas fa-map-marker-alt"></i></a>
+                    <a href="https://www.instagram.com/nashtikka" target="_blank" rel="noopener" title="إنستقرام"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@nashtikka" target="_blank" rel="noopener" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://linktr.ee/nashtikka" target="_blank" rel="noopener" title="لينك تري">
                         <img src="linktree-logo.png" alt="Linktree">
                     </a>
                 </div>
-                <p style="margin-top: 15px;"><strong id="footerSnokLabel">سنوك برجر:</strong></p>
+                <p style="margin-top: 15px;"><strong data-t="footerSnokLabel">سنوك برجر:</strong></p>
                 <div class="footer-social-row">
-                    <a href="https://maps.app.goo.gl/EGSpajR4fYFLCVtD8" target="_blank" title="قوقل ماب"><i class="fas fa-map-marker-alt"></i></a>
-                    <a href="https://www.instagram.com/snok.burger/" target="_blank" title="إنستقرام"><i class="fab fa-instagram"></i></a>
-                    <a href="https://www.tiktok.com/@snok.burger.sa" target="_blank" title="تيك توك"><i class="fab fa-tiktok"></i></a>
-                    <a href="https://linktr.ee/snokburger" target="_blank" title="لينك تري">
+                    <a href="https://maps.app.goo.gl/EGSpajR4fYFLCVtD8" target="_blank" rel="noopener" title="قوقل ماب"><i class="fas fa-map-marker-alt"></i></a>
+                    <a href="https://www.instagram.com/snok.burger/" target="_blank" rel="noopener" title="إنستقرام"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@snok.burger.sa" target="_blank" rel="noopener" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://linktr.ee/snokburger" target="_blank" rel="noopener" title="لينك تري">
                         <img src="linktree-logo.png" alt="Linktree">
                     </a>
                 </div>
             </div>
 
             <div class="footer-col footer-left-col">
-                <h3 id="companyFooterName">شركة ناش تكا</h3>
-                <p id="footerRegText">السجل التجاري: 7035150056</p>
-                <p id="footerVatText">الرقم الضريبي: 315075262500003</p>
-                <h3 style="margin-top: 20px;" id="contactUsFooterTitle">تواصل معنا</h3>
-                <p id="footerPhone">رقم الجوال: 0504526880</p>
-                <p id="footerEmail">البريد الإلكتروني: Nashtikka@gmail.com</p>
+                <h3 data-t="companyFooterName">شركة ناش تكا</h3>
+                <p><span data-t="lblCR">السجل التجاري:</span> 7035150056</p>
+                <p><span data-t="lblVAT">الرقم الضريبي:</span> 315075262500003</p>
+                <p><span data-t="lblAddress">العنوان:</span> <span data-t="addressText">مكة المكرمة، المملكة العربية السعودية</span></p>
+                <h3 style="margin-top: 20px;" data-t="contactUsFooterTitle">تواصل معنا</h3>
+                <p><span data-t="lblPhone">رقم الجوال:</span> <a href="tel:+966504526880" dir="ltr">0504526880</a></p>
+                <p><span data-t="lblEmail">البريد الإلكتروني:</span> <a href="mailto:info@nashtikka.com">info@nashtikka.com</a></p>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p id="footerCopy">جميع الحقوق محفوظة لشركة ناش تكا © 2026</p>
+            <a href="#about" data-t="navAbout">نبذة عنا</a> |
+            <a href="#contact" data-t="navContact">تواصل معنا</a> |
+            <a href="privacy.html" class="privacy-link" data-t="navPrivacy">سياسة الخصوصية</a>
+            <p data-t="footerCopy">جميع الحقوق محفوظة لشركة ناش تكا © 2026</p>
         </div>
     </footer>
 
     <script>
+        // ===== النصوص بالعربي والإنجليزي (عدّل من هنا) =====
+        const T = {
+            ar: {
+                pageTitle: 'شركة ناش تكا | Nash Tikka Company',
+                brandHeaderName: 'شركة ناش تكا',
+                navHome: 'الرئيسية', navAbout: 'نبذة عنا', navContact: 'تواصل معنا', navPrivacy: 'سياسة الخصوصية',
+                langBtn: 'English 🇬🇧',
+                heroTitle: 'مذاق صُنع بحب منذ 2022',
+                heroDesc: 'نعمل في شركة ناش تكا على إثراء قطاع الأغذية والمشروبات من خلال تقديم مفاهيم طهي مبتكرة تعتمد أعلى معايير الجودة والضيافة في مكة المكرمة.',
+                heroBtn: 'استكشف مطاعمنا',
+                brandsTitle: 'علاماتنا التجارية',
+                nashCardTitle: 'مطعم ناش تكا',
+                nashDesc: 'وجهة عشاق التكا والمشويات بنكهات خاصة وتتبيلات مدروسة تعكس التزامنا بالابتكار والأصالة.',
+                nashLocText: 'مكة - الشوقية',
+                snokCardTitle: 'مطعم سنوك برجر',
+                snokDesc: 'تجربة برجر عصرية ومتكاملة تعتمد على المكونات الطازجة يومياً والتحضير الدقيق لتقديم طعم لا يُنسى.',
+                snokLocText: 'مكة - الشرائع',
+                aboutMainTitle: 'نبذة عنا',
+                aboutSubHeading: 'قصتنا – مذاق صُنع بحب منذ 2022',
+                aboutText1: 'بدأت حكاية شركة ناش تكا في قلب مكة المكرمة عام 2022م، بدافع شغفنا العميق بصناعة تجارب طعام استثنائية تبقى في الذاكرة. لم تكن الغاية مجرد تقديم وجبات، بل خلق لحظات ممتعة تجمع العائلة والأصدقاء حول أطباق محضّرة بعناية فائقة.',
+                aboutText2: 'تترجم الشركة هذا الشغف عبر علامتين مميزتين:',
+                aboutList: '<li><strong>ناش تكا (الشوقية):</strong> حيث يلتقي سر التتبيل بإتقان التحضير ليقدم لكم تجربة تكا فريدة غنية بالنكهات اللذيذة.</li><li><strong>سنوك برجر (الشرائع):</strong> وجهة البرجر العصري لعشاق اللحم الطازج، والخبز الطري، والصوصات المبتكرة.</li>',
+                aboutText3: 'نلتزم في كل مطعم تديره عائلة ناش تكا باختيار أجود المكونات المحلية الطازجة واتباع أعلى مقاييس النظافة والسلامة، لنقدم لكم دائماً المذاق الذي تستحقونه.',
+                contactMainTitle: 'تواصل معنا',
+                contactInfoHeading: 'تواصل مع إدارة الشركة',
+                lblPhone: 'رقم الجوال:', lblEmail: 'البريد الإلكتروني:', lblAddress: 'العنوان:',
+                lblCR: 'السجل التجاري:', lblVAT: 'الرقم الضريبي:',
+                addressText: 'مكة المكرمة، المملكة العربية السعودية',
+                footerCol1Title: 'روابط الفروع ومنصات التواصل',
+                footerNashLabel: 'ناش تكا:', footerSnokLabel: 'سنوك برجر:',
+                companyFooterName: 'شركة ناش تكا',
+                contactUsFooterTitle: 'تواصل معنا',
+                footerCopy: 'جميع الحقوق محفوظة لشركة ناش تكا © 2026'
+            },
+            en: {
+                pageTitle: 'Nash Tikka Company | شركة ناش تكا',
+                brandHeaderName: 'Nash Tikka Company',
+                navHome: 'Home', navAbout: 'About Us', navContact: 'Contact Us', navPrivacy: 'Privacy Policy',
+                langBtn: 'العربية 🇸🇦',
+                heroTitle: 'A Taste Made With Love Since 2022',
+                heroDesc: 'At Nash Tikka Company, we enrich the F&B sector by offering innovative culinary concepts based on quality and hospitality in Makkah.',
+                heroBtn: 'Explore Our Restaurants',
+                brandsTitle: 'Our Brands',
+                nashCardTitle: 'Nash Tikka Restaurant',
+                nashDesc: 'The ultimate destination for tikka and grill lovers with unique flavors.',
+                nashLocText: 'Makkah - Al Shouqiya',
+                snokCardTitle: 'Snok Burger Restaurant',
+                snokDesc: 'A modern and complete burger experience based on daily fresh ingredients.',
+                snokLocText: 'Makkah - Al Sharae',
+                aboutMainTitle: 'About Us',
+                aboutSubHeading: 'Our Story – A Taste Made with Love Since 2022',
+                aboutText1: 'The story of Nash Tikka Company began in the heart of Makkah in 2022, driven by our deep passion for creating unforgettable dining experiences. The goal was never just to serve meals, but to create joyful moments bringing together family and friends over meticulously prepared dishes.',
+                aboutText2: 'The company translates this passion through two distinct brands:',
+                aboutList: '<li><strong>Nash Tikka (Al Shouqiya):</strong> Where the secret of seasoning meets culinary precision to offer you a unique tikka experience rich in delicious flavors.</li><li><strong>Snok Burger (Al Sharae):</strong> The modern burger destination for lovers of fresh meat, soft buns, and innovative sauces.</li>',
+                aboutText3: 'In every restaurant managed by the Nash Tikka family, we are committed to choosing the finest fresh local ingredients and adhering to the highest standards of hygiene and safety, to always bring you the taste you deserve.',
+                contactMainTitle: 'Contact Us',
+                contactInfoHeading: 'Contact Management',
+                lblPhone: 'Phone:', lblEmail: 'Email:', lblAddress: 'Address:',
+                lblCR: 'Commercial Register:', lblVAT: 'VAT Number:',
+                addressText: 'Makkah, Kingdom of Saudi Arabia',
+                footerCol1Title: 'Branches & Social Platforms',
+                footerNashLabel: 'Nash Tikka:', footerSnokLabel: 'Snok Burger:',
+                companyFooterName: 'Nash Tikka Company',
+                contactUsFooterTitle: 'Contact Us',
+                footerCopy: 'All Rights Reserved to Nash Tikka Company © 2026'
+            }
+        };
+
+        // ===== القائمة الجانبية =====
         function toggleMenu() {
-            const menu = document.getElementById('sideMenu');
-            menu.classList.toggle('open');
+            document.getElementById('sideMenu').classList.toggle('open');
         }
 
-        function switchPage(pageId) {
-            const menu = document.getElementById('sideMenu');
-            if (menu.classList.contains('open')) {
-                menu.classList.remove('open');
-            }
+        // ===== التنقل بين الصفحات (روابط حقيقية: #home / #about / #contact) =====
+        const pages = { home: 'homePage', about: 'aboutPage', contact: 'contactPage', brands: 'homePage' };
+        function showPageFromHash() {
+            const key = (location.hash || '#home').substring(1);
+            const pageId = pages[key] || 'homePage';
+            document.getElementById('sideMenu').classList.remove('open');
             document.querySelectorAll('.page-content').forEach(p => p.classList.remove('active'));
-            
-            if(pageId === 'home') {
-                document.getElementById('homePage').classList.add('active');
-            } else if(pageId === 'about') {
-                document.getElementById('aboutPage').classList.add('active');
-            } else if(pageId === 'contact') {
-                document.getElementById('contactPage').classList.add('active');
+            document.getElementById(pageId).classList.add('active');
+            if (key === 'brands') {
+                document.getElementById('brandsSection').scrollIntoView({ behavior: 'smooth' });
+            } else {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
             }
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        window.addEventListener('hashchange', showPageFromHash);
+        // للتوافق مع أي رابط قديم يستدعي switchPage
+        function switchPage(id) { location.hash = id; }
+
+        // ===== تبديل اللغة =====
+        let currentLang = 'ar';
+        function applyLanguage(lang) {
+            currentLang = lang;
+            const t = T[lang];
+            const html = document.getElementById('htmlRoot');
+            html.setAttribute('lang', lang);
+            html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+            document.title = t.pageTitle;
+            document.getElementById('brandHeaderName').innerText = t.brandHeaderName;
+            const langBtn = document.getElementById('langBtn');
+            langBtn.innerText = t.langBtn;
+            langBtn.setAttribute('href', lang === 'ar' ? '?lang=en' : '?lang=ar');
+            document.querySelectorAll('[data-t]').forEach(el => {
+                const val = t[el.getAttribute('data-t')];
+                if (val === undefined) return;
+                if (el.hasAttribute('data-html')) el.innerHTML = val; else el.innerText = val;
+            });
+            // رابط سياسة الخصوصية يفتح بنفس اللغة
+            document.querySelectorAll('.privacy-link').forEach(a => a.setAttribute('href', lang === 'en' ? 'privacy.html?lang=en' : 'privacy.html'));
+            // حفظ اللغة في الرابط بدون إعادة تحميل
+            const url = new URL(location.href);
+            if (lang === 'en') url.searchParams.set('lang', 'en'); else url.searchParams.delete('lang');
+            history.replaceState(null, '', url);
+        }
+        function toggleLanguage() {
+            applyLanguage(currentLang === 'ar' ? 'en' : 'ar');
         }
 
+        // ===== السلايدرات =====
         let currentSlide = 0;
         const slides = document.querySelectorAll('.hero-slide');
-        function nextSlide() {
-            if(slides.length === 0) return;
+        setInterval(() => {
+            if (slides.length === 0) return;
             slides[currentSlide].classList.remove('active');
             currentSlide = (currentSlide + 1) % slides.length;
             slides[currentSlide].classList.add('active');
-        }
-        setInterval(nextSlide, 4000);
+        }, 4000);
 
-        let currentFeatureSlide = 0;
-        const featureSlides = document.querySelectorAll('.image-slideshow-container');
         setInterval(() => {
-            featureSlides.forEach(container => {
+            document.querySelectorAll('.image-slideshow-container').forEach(container => {
                 const innerSlides = container.querySelectorAll('.feature-slide');
-                if(innerSlides.length > 0) {
+                if (innerSlides.length > 0) {
                     let activeIndex = Array.from(innerSlides).findIndex(s => s.classList.contains('active'));
+                    if (activeIndex < 0) activeIndex = 0;
                     innerSlides[activeIndex].classList.remove('active');
-                    let nextIndex = (activeIndex + 1) % innerSlides.length;
-                    innerSlides[nextIndex].classList.add('active');
+                    innerSlides[(activeIndex + 1) % innerSlides.length].classList.add('active');
                 }
             });
         }, 4000);
 
-        let currentLang = 'ar';
-        function toggleLanguage() {
-            const html = document.getElementById('htmlRoot');
-            const langBtn = document.getElementById('langBtn');
-            
-            if (currentLang === 'ar') {
-                currentLang = 'en';
-                html.setAttribute('lang', 'en');
-                html.setAttribute('dir', 'ltr');
-                langBtn.innerText = 'العربية 🇸🇦';
-                
-                document.getElementById('brandHeaderName').innerText = 'Nash Tikka Company';
-                document.getElementById('sideMenuSubText').innerText = 'Nash Tikka Company';
-                document.getElementById('navHome').innerText = 'Home';
-                document.getElementById('navAbout').innerText = 'About Us';
-                document.getElementById('navContact').innerText = 'Contact Us';
-                document.getElementById('heroTitle').innerText = 'A Taste Made With Love Since 2022';
-                document.getElementById('heroDesc').innerText = 'At Nash Tikka Company, we enrich the F&B sector by offering innovative culinary concepts based on quality and hospitality in Makkah.';
-                document.getElementById('heroBtn').innerText = 'Explore Our Restaurants';
-                document.getElementById('brandsTitle').innerText = 'Our Brands';
-                document.getElementById('nashCardTitle').innerText = 'Nash Tikka Restaurant';
-                document.getElementById('nashDesc').innerText = 'The ultimate destination for tikka and grill lovers with unique flavors.';
-                document.getElementById('nashLocText').innerText = 'Makkah - Al Shouqiya';
-                document.getElementById('snokCardTitle').innerText = 'Snok Burger Restaurant';
-                document.getElementById('snokDesc').innerText = 'A modern and complete burger experience based on daily fresh ingredients.';
-                document.getElementById('snokLocText').innerText = 'Makkah - Al Sharae';
-                
-                document.getElementById('aboutMainTitle').innerText = 'About Us';
-                document.getElementById('aboutSubHeading').innerText = 'Our Story – A Taste Made with Love Since 2022';
-                document.getElementById('aboutText1').innerText = 'The story of Nash Tikka Company began in the heart of Makkah in 2022, driven by our deep passion for creating unforgettable dining experiences. The goal was never just to serve meals, but to create joyful moments bringing together family and friends over meticulously prepared dishes.';
-                document.getElementById('aboutText2').innerText = 'The company translates this passion through two distinct brands:';
-                document.getElementById('aboutList').innerHTML = '<li><strong>Nash Tikka (Al Shouqiya):</strong> Where the secret of seasoning meets culinary precision to offer you a unique tikka experience rich in delicious flavors.</li><li><strong>Snok Burger (Al Sharae):</strong> The modern burger destination for lovers of fresh meat, soft buns, and innovative sauces.</li>';
-                document.getElementById('aboutText3').innerText = 'In every restaurant managed by the Nash Tikka family, we are committed to choosing the finest fresh local ingredients and adhering to the highest standards of hygiene and safety, to always bring you the taste you deserve.';
-
-                document.getElementById('contactMainTitle').innerText = 'Contact Us';
-                document.getElementById('contactInfoHeading').innerText = 'Contact Management';
-                document.getElementById('contactPhoneDisplay').innerHTML = '<strong>Phone:</strong> 0504526880';
-                document.getElementById('contactEmailDisplay').innerHTML = '<strong>Email:</strong> Nashtikka@gmail.com';
-                document.getElementById('contactLocationDisplay').innerHTML = '<strong>Address:</strong> Makkah, Saudi Arabia';
-                document.getElementById('footerCol1Title').innerText = 'Branches & Social Platforms';
-                document.getElementById('footerNashLabel').innerText = 'Nash Tikka:';
-                document.getElementById('footerSnokLabel').innerText = 'Snok Burger:';
-                document.getElementById('companyFooterName').innerText = 'Nash Tikka Company';
-                document.getElementById('footerRegText').innerText = 'Commercial Register: 7035150056';
-                document.getElementById('footerVatText').innerText = 'VAT Number: 315075262500003';
-                document.getElementById('contactUsFooterTitle').innerText = 'Contact Us';
-                document.getElementById('footerPhone').innerText = 'Phone: 0504526880';
-                document.getElementById('footerEmail').innerText = 'Email: Nashtikka@gmail.com';
-                document.getElementById('footerCopy').innerText = 'All Rights Reserved to Nash Tikka Company © 2026';
-            } else {
-                currentLang = 'ar';
-                html.setAttribute('lang', 'ar');
-                html.setAttribute('dir', 'rtl');
-                langBtn.innerText = 'English 🇬🇧';
-                
-                document.getElementById('brandHeaderName').innerText = 'شركة ناش تكا';
-                document.getElementById('sideMenuSubText').innerText = 'Nash Tikka Company';
-                document.getElementById('navHome').innerText = 'الرئيسية';
-                document.getElementById('navAbout').innerText = 'نبذة عنا';
-                document.getElementById('navContact').innerText = 'تواصل معنا';
-                document.getElementById('heroTitle').innerText = 'مذاق صُنع بحب منذ 2022';
-                document.getElementById('heroDesc').innerText = 'نعمل في شركة ناش تكا على إثراء قطاع الأغذية والمشروبات من خلال تقديم مفاهيم طهي مبتكرة تعتمد أعلى معايير الجودة والضيافة في مكة المكرمة.';
-                document.getElementById('heroBtn').innerText = 'استكشف مطاعمنا';
-                document.getElementById('brandsTitle').innerText = 'علاماتنا التجارية';
-                document.getElementById('nashCardTitle').innerText = 'مطعم ناش تكا';
-                document.getElementById('nashDesc').innerText = 'وجهة عشاق التكا والمشويات بنكهات خاصة وتتبيلات مدروسة تعكس التزامنا بالابتكار والأصالة.';
-                document.getElementById('nashLocText').innerText = 'مكة - الشوقية';
-                document.getElementById('snokCardTitle').innerText = 'مطعم سنوك برجر';
-                document.getElementById('snokDesc').innerText = 'تجربة برجر عصرية ومتكاملة تعتمد على المكونات الطازجة يومياً والتحضير الدقيق لتقديم طعم لا يُنسى.';
-                document.getElementById('snokLocText').innerText = 'مكة - الشرائع';
-                
-                document.getElementById('aboutMainTitle').innerText = 'نبذة عنا';
-                document.getElementById('aboutSubHeading').innerText = 'قصتنا – مذاق صُنع بحب منذ 2022';
-                document.getElementById('aboutText1').innerText = 'بدأت حكاية شركة ناش تكا في قلب مكة المكرمة عام 2022م، بدافع شغفنا العميق بصناعة تجارب طعام استثنائية تبقى في الذاكرة. لم تكن الغاية مجرد تقديم وجبات، بل خلق لحظات ممتعة تجمع العائلة والأصدقاء حول أطباق محضّرة بعناية فائقة.';
-                document.getElementById('aboutText2').innerText = 'تترجم الشركة هذا الشغف عبر علامتين مميزتين:';
-                document.getElementById('aboutList').innerHTML = '<li><strong>ناش تكا (الشوقية):</strong> حيث يلتقي سر التتبيل بإتقان التحضير ليقدم لكم تجربة تكا فريدة غنية بالنكهات اللذيذة.</li><li><strong>سنوك برجر (الشرائع):</strong> وجهة البرجر العصري لعشاق اللحم الطازج، والخبز الطري، والصوصات المبتكرة.</li>';
-                document.getElementById('aboutText3').innerText = 'نلتزم في كل مطعم تديره عائلة ناش تكا باختيار أجود المكونات المحلية الطازجة واتباع أعلى مقاييس النظافة والسلامة، لنقدم لكم دائماً المذاق الذي تستحقونه.';
-
-                document.getElementById('contactMainTitle').innerText = 'تواصل معنا';
-                document.getElementById('contactInfoHeading').innerText = 'تواصل مع إدارة الشركة';
-                document.getElementById('contactPhoneDisplay').innerHTML = '<strong>رقم الجوال:</strong> 0504526880';
-                document.getElementById('contactEmailDisplay').innerHTML = '<strong>البريد الإلكتروني:</strong> Nashtikka@gmail.com';
-                document.getElementById('contactLocationDisplay').innerHTML = '<strong>العنوان:</strong> مكة المكرمة، المملكة العربية السعودية';
-                document.getElementById('footerCol1Title').innerText = 'روابط الفروع ومنصات التواصل';
-                document.getElementById('footerNashLabel').innerText = 'ناش تكا:';
-                document.getElementById('footerSnokLabel').innerText = 'سنوك برجر:';
-                document.getElementById('companyFooterName').innerText = 'شركة ناش تكا';
-                document.getElementById('footerRegText').innerText = 'السجل التجاري: 7035150056';
-                document.getElementById('contactUsFooterTitle').innerText = 'تواصل معنا';
-                document.getElementById('footerPhone').innerText = 'رقم الجوال: 0504526880';
-                document.getElementById('footerEmail').innerText = 'البريد الإلكتروني: Nashtikka@gmail.com';
-                document.getElementById('footerCopy').innerText = 'جميع الحقوق محفوظة لشركة ناش تكا © 2026';
-            }
-        }
+        // ===== عند فتح الصفحة =====
+        if (new URLSearchParams(location.search).get('lang') === 'en') applyLanguage('en');
+        if (location.hash) showPageFromHash();
     </script>
 
 </body>
